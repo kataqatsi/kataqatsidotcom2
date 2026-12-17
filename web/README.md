@@ -2,14 +2,9 @@
 
 ## Quick Start
 
-1. Set the `API_URL` in `/scripts/generate_schemas.sh`
-1. ```bash
-   # generate types from openapi json
-   ./scripts/generate_schemas.sh
-   ```
-1. ```bash
-   bun run dev
-   ```
+```bash
+npm run dev
+```
 
 ## Vite Docs
 

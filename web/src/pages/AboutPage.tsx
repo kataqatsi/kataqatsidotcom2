@@ -12,6 +12,11 @@ const previousWork: {
   accomplishment: string;
 }[] = [
   {
+    company: 'Kaizen Waste',
+    role: 'CTO',
+    accomplishment: 'Scaled technology from 5 to 10+ apartment complexes',
+  },
+  {
     company: 'Truthkeep.ai',
     role: 'AI Engineer / AI Consultant',
     accomplishment: 'Won contract with Microchip, Onsemi, and other big companies',
